@@ -1,142 +1,18 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
 <meta name="description" content="Portfolio of a graphic designer and cybersecurity learner: logo designs, poster designs, cybersecurity labs, education and contact details.">
+
+<!-- Google Search Console Verification -->
+<meta name="google-site-verification" content="lZNp6ZKJu5s-rVxiEIcWxLYXvymPXKWL__HHo5r2udw" />
+
 <title>Graphic Design &amp; Cybersecurity Portfolio</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<style>
-:root {
-  --bg: #f3f6fa; --card: #ffffff; --ink: #0b1120; --muted: #586277; --line: #dce2ec;
-  --design: #3a5bff; --accent: #3a5bff; --sec: #0e9aa7; --pop: #cbd9ff; --on-accent: #ffffff;
-  --fx-a: #8391ab; --fx-b: #3a5bff;
-  --display: "Sora", "Helvetica Neue", Arial, sans-serif;
-  --body: "DM Sans", "Helvetica Neue", Arial, sans-serif;
-  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.65;
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
-  padding-block: 20px 48px;
-}
-a { color: inherit; }
-a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-.fx { position: fixed; z-index: 0; pointer-events: none; }
-.wrap { max-width: 960px; margin: 0 auto; position: relative; z-index: 1; }
-
-/* top bar */
-.bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 24px; padding-block: 8px; }
-.logo { font-family: var(--display); font-weight: 600; font-size: 20px; text-decoration: none; letter-spacing: -0.02em; }
-.bar nav { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 15px; }
-.bar nav a { color: var(--muted); text-decoration: none; }
-.bar nav a:hover { color: var(--ink); }
-
-/* 1. hero */
-.hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px; align-items: center; padding-block: clamp(48px, 9vw, 96px) clamp(40px, 7vw, 72px); }
-.status { display: flex; flex-wrap: wrap; gap: 6px 20px; font-family: var(--mono); font-size: 13px; color: var(--muted); margin: 0 0 20px; }
-.status b { font-weight: 500; color: var(--ink); }
-.role { font-family: var(--mono); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
-h1 { font-family: var(--display); font-weight: 600; font-size: clamp(38px, 7.4vw, 76px); line-height: 1.04; letter-spacing: -0.045em; margin: 0 0 24px; text-wrap: balance; }
-h1 .d { color: var(--design); }
-.lede { max-width: 52ch; font-size: 18px; color: var(--muted); margin: 0 0 28px; }
-.btns { display: flex; flex-wrap: wrap; gap: 12px; }
-.btn { display: inline-block; padding: 11px 22px; border-radius: 999px; font-weight: 500; font-size: 15px; text-decoration: none; border: 1px solid var(--ink); }
-.btn.primary { background: var(--ink); color: var(--bg); }
-.me { position: relative; justify-self: center; width: min(100%, 300px); aspect-ratio: 1; }
-.me .photo { position: absolute; inset: 0; border-radius: 50%; background: var(--pop); display: grid; place-items: center; font-family: var(--display); font-weight: 600; font-size: 84px; color: var(--ink); overflow: hidden; }
-.me .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.me .ring { position: absolute; inset: -12px; border-radius: 50%; border: 1px dashed var(--accent); }
-
-/* sections */
-section { padding-block: clamp(40px, 7vw, 72px) 8px; }
-.eyebrow { font-family: var(--mono); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
-h2 { font-family: var(--display); font-weight: 600; font-size: clamp(26px, 4.2vw, 40px); line-height: 1.1; letter-spacing: -0.035em; margin: 0 0 28px; text-wrap: balance; }
-h3.sub { font-family: var(--mono); font-weight: 500; font-size: 14px; margin: 0 0 16px; color: var(--design); }
-h3.sub.s { color: var(--sec); }
-.block + .block { margin-top: 52px; }
-.note { font-family: var(--mono); font-size: 12px; color: var(--muted); margin: 14px 0 0; }
-
-/* 2. about */
-.habits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 48px; }
-.habits > div { border-top: 1px solid var(--line); padding-top: 16px; }
-.habits h4 { font-family: var(--display); font-weight: 600; font-size: 20px; margin: 0 0 8px; letter-spacing: -0.02em; }
-.habits p { margin: 0; color: var(--muted); font-size: 16px; }
-
-/* 3. skills */
-.skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; }
-.skills h3 { font-family: var(--mono); font-weight: 500; font-size: 14px; margin: 0 0 14px; }
-.skills .g h3 { color: var(--design); }
-.skills .c h3 { color: var(--sec); }
-.skills .p h3 { color: var(--ink); }
-.skills .k h3 { color: var(--design); }
-.tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
-.tags li { font-size: 15px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); }
-.skills .g li, .skills .k li { border-color: color-mix(in srgb, var(--design) 45%, var(--line)); }
-.skills .c li { border-color: color-mix(in srgb, var(--sec) 45%, var(--line)); }
-
-/* 4. projects */
-.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.tile { margin: 0; }
-.tile .art { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: var(--card); aspect-ratio: 4 / 5; }
-.grid.sq .art { aspect-ratio: 1; }
-.tile svg { display: block; width: 100%; height: 100%; }
-.tile figcaption { display: flex; justify-content: space-between; gap: 12px; padding: 10px 2px 0; font-family: var(--mono); font-size: 12px; color: var(--muted); }
-.f-accent { fill: var(--accent); } .f-pop { fill: var(--pop); } .f-ink { fill: var(--ink); } .f-bg { fill: var(--bg); } .f-card { fill: var(--card); }
-.s-bg { stroke: var(--bg); fill: none; } .s-ink { stroke: var(--ink); fill: none; } .s-acc { stroke: var(--accent); fill: none; }
-
-/* list rows: security projects, education */
-.proj { border-top: 1px solid var(--ink); }
-.proj .r { display: grid; grid-template-columns: 110px minmax(0, 1fr) auto; gap: 6px 24px; padding-block: 20px; border-bottom: 1px solid var(--line); align-items: baseline; }
-.proj .t { font-family: var(--mono); font-size: 12px; color: var(--sec); }
-.proj .t.d { color: var(--design); }
-.proj h4 { font-family: var(--display); font-weight: 600; font-size: 20px; margin: 0; letter-spacing: -0.02em; }
-.proj p { margin: 2px 0 0; color: var(--muted); font-size: 16px; }
-.proj .na { font-family: var(--mono); font-size: 13px; color: var(--muted); }
-
-/* 6. contact */
-.contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 32px 48px; align-items: start; }
-.contact .intro p { margin: 0 0 24px; color: var(--muted); max-width: 40ch; }
-.links { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--ink); }
-.links li { border-bottom: 1px solid var(--line); }
-.links a { display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; gap: 12px; align-items: baseline; padding-block: 14px; text-decoration: none; }
-.links span { font-family: var(--mono); font-size: 12px; color: var(--muted); }
-.links b { font-weight: 500; font-size: 15px; overflow-wrap: anywhere; }
-.links i { font-style: normal; font-family: var(--mono); color: var(--accent); transition: transform 0.2s; }
-.links a:hover i { transform: translateX(4px); }
-form { display: grid; gap: 16px; border: 1px solid var(--line); border-radius: 16px; padding: clamp(20px, 4vw, 32px); background: color-mix(in srgb, var(--card) 70%, transparent); }
-label { display: grid; gap: 6px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
-input, textarea { font: 400 16px var(--body); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 11px 14px; width: 100%; }
-textarea { min-height: 130px; resize: vertical; }
-input::placeholder, textarea::placeholder { color: var(--muted); opacity: 0.7; }
-form .btn { justify-self: start; cursor: pointer; font-family: var(--body); }
-#form-msg { margin: 0; font-family: var(--mono); font-size: 12px; color: var(--muted); min-height: 1.4em; }
-.rules { margin-top: 32px; font-family: var(--mono); font-size: 12px; color: var(--muted); border-left: 3px solid var(--sec); padding-left: 14px; max-width: 70ch; }
-footer { padding-top: 40px; font-family: var(--mono); font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
-
-/* back to top */
-.totop { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 48px; height: 48px; border-radius: 50%; border: 0; background: var(--ink); color: var(--bg); cursor: pointer; display: grid; place-items: center; z-index: 5; }
-.totop svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
-.totop:hover { transform: translateY(-3px); }
-[hidden] { display: none !important; }
-
-@media (max-width: 760px) {
-  .hero { grid-template-columns: 1fr; gap: 36px; }
-  .me { justify-self: start; width: min(70%, 240px); margin-left: 12px; }
-  .habits, .skills, .contact { grid-template-columns: 1fr; }
-  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-  .proj .r { grid-template-columns: 1fr; }
-}
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .totop:hover, .links a:hover i { transform: none; } }
-</style>
-<link rel="stylesheet" href="/assets/anim.css">
-<link rel="stylesheet" href="/assets/theme.css">
-<script src="/assets/bg.js" defer></script>
-<script src="/assets/anim.js" defer></script>
 </head>
+</html>
 <body data-page="home">
 <canvas class="fx" id="fx" aria-hidden="true"></canvas>
 
